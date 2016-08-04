@@ -1,2 +1,0 @@
-# Spis treści
-* [[Specyfikacja|specyfikacja]]
