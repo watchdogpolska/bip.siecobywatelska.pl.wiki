@@ -1,1 +1,2 @@
-Welcome to the bip.siecobywatelska.pl wiki!
+# Spis treści
+* [[Specyfikacja|specyfikacja]]
